@@ -1,0 +1,17 @@
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+[RTC] port range: 49150-65500 | listen IPs: 127.0.0.1
+🚀 MediaSDK running on :3000
+{"level":30,"time":"2026-02-12 16:41:24","service":"media-sdk","workerPid":26336,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-12 16:41:25","service":"media-sdk","workerPid":11144,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-12 16:41:25","service":"media-sdk","workerPid":29380,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-12 16:41:25","service":"media-sdk","workerPid":7912,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-12 16:41:25","service":"media-sdk","workerPid":20552,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-12 16:41:25","service":"media-sdk","workerPid":33572,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-12 16:41:25","service":"media-sdk","workerPid":22312,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-12 16:41:25","service":"media-sdk","workerPid":29628,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-12 16:41:25","service":"media-sdk","workerPid":26792,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-12 16:41:26","service":"media-sdk","workerPid":34156,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-12 16:41:26","service":"media-sdk","workerPid":21540,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-12 16:41:26","service":"media-sdk","workerPid":9628,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-12 16:41:26","service":"media-sdk","workers":12,"msg":"mediasoup workers started"}
+✅ MediaSDK started

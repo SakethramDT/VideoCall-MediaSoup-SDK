@@ -1,0 +1,140 @@
+{"level":30,"time":1770024215092,"service":"media-sdk","workerPid":20020,"msg":"mediasoup worker created"}
+{"level":30,"time":1770024215189,"service":"media-sdk","workerPid":24792,"msg":"mediasoup worker created"}
+{"level":30,"time":1770024215278,"service":"media-sdk","workerPid":29796,"msg":"mediasoup worker created"}
+{"level":30,"time":1770024215367,"service":"media-sdk","workerPid":29228,"msg":"mediasoup worker created"}
+{"level":30,"time":1770024215461,"service":"media-sdk","workerPid":31368,"msg":"mediasoup worker created"}
+{"level":30,"time":1770024215545,"service":"media-sdk","workerPid":28984,"msg":"mediasoup worker created"}
+{"level":30,"time":1770024215628,"service":"media-sdk","workerPid":15536,"msg":"mediasoup worker created"}
+{"level":30,"time":1770024215715,"service":"media-sdk","workerPid":28500,"msg":"mediasoup worker created"}
+{"level":30,"time":1770024215800,"service":"media-sdk","workerPid":4540,"msg":"mediasoup worker created"}
+{"level":30,"time":1770024215887,"service":"media-sdk","workerPid":29440,"msg":"mediasoup worker created"}
+{"level":30,"time":1770024215995,"service":"media-sdk","workerPid":25904,"msg":"mediasoup worker created"}
+{"level":30,"time":1770024216080,"service":"media-sdk","workerPid":5328,"msg":"mediasoup worker created"}
+{"level":30,"time":1770024216080,"service":"media-sdk","workers":12,"msg":"mediasoup workers started"}
+{"level":30,"time":1770025977145,"service":"media-sdk","workerPid":1564,"msg":"mediasoup worker created"}
+{"level":30,"time":1770025977292,"service":"media-sdk","workerPid":2776,"msg":"mediasoup worker created"}
+{"level":30,"time":1770025977417,"service":"media-sdk","workerPid":9944,"msg":"mediasoup worker created"}
+{"level":30,"time":1770025977578,"service":"media-sdk","workerPid":16236,"msg":"mediasoup worker created"}
+{"level":30,"time":1770025977692,"service":"media-sdk","workerPid":17880,"msg":"mediasoup worker created"}
+{"level":30,"time":1770025977817,"service":"media-sdk","workerPid":30484,"msg":"mediasoup worker created"}
+{"level":30,"time":1770025977936,"service":"media-sdk","workerPid":12644,"msg":"mediasoup worker created"}
+{"level":30,"time":1770025978061,"service":"media-sdk","workerPid":7700,"msg":"mediasoup worker created"}
+{"level":30,"time":1770025978178,"service":"media-sdk","workerPid":29652,"msg":"mediasoup worker created"}
+{"level":30,"time":1770025978287,"service":"media-sdk","workerPid":12616,"msg":"mediasoup worker created"}
+{"level":30,"time":1770025978415,"service":"media-sdk","workerPid":19232,"msg":"mediasoup worker created"}
+{"level":30,"time":1770025978543,"service":"media-sdk","workerPid":11276,"msg":"mediasoup worker created"}
+{"level":30,"time":1770025978543,"service":"media-sdk","workers":12,"msg":"mediasoup workers started"}
+{"level":30,"time":1770026485646,"service":"media-sdk","workerPid":16636,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026485731,"service":"media-sdk","workerPid":19452,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026485816,"service":"media-sdk","workerPid":20088,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026485906,"service":"media-sdk","workerPid":18928,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026485989,"service":"media-sdk","workerPid":32884,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026486072,"service":"media-sdk","workerPid":26180,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026486161,"service":"media-sdk","workerPid":27896,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026486246,"service":"media-sdk","workerPid":25664,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026486335,"service":"media-sdk","workerPid":34752,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026486418,"service":"media-sdk","workerPid":28936,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026486502,"service":"media-sdk","workerPid":21508,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026486594,"service":"media-sdk","workerPid":25468,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026486595,"service":"media-sdk","workers":12,"msg":"mediasoup workers started"}
+{"level":30,"time":1770026715805,"service":"media-sdk","workerPid":5132,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026715923,"service":"media-sdk","workerPid":33472,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026716050,"service":"media-sdk","workerPid":3724,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026716218,"service":"media-sdk","workerPid":23984,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026716316,"service":"media-sdk","workerPid":20628,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026716418,"service":"media-sdk","workerPid":30016,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026716513,"service":"media-sdk","workerPid":32928,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026716592,"service":"media-sdk","workerPid":9140,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026716680,"service":"media-sdk","workerPid":25192,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026716776,"service":"media-sdk","workerPid":2976,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026716877,"service":"media-sdk","workerPid":30656,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026716974,"service":"media-sdk","workerPid":23724,"msg":"mediasoup worker created"}
+{"level":30,"time":1770026716974,"service":"media-sdk","workers":12,"msg":"mediasoup workers started"}
+{"level":30,"time":1770027886177,"service":"media-sdk","msg":"Media server listening"}
+{"level":30,"time":1770027886332,"service":"media-sdk","workerPid":7784,"msg":"mediasoup worker created"}
+{"level":30,"time":1770027886452,"service":"media-sdk","workerPid":34648,"msg":"mediasoup worker created"}
+{"level":30,"time":1770027886569,"service":"media-sdk","workerPid":15200,"msg":"mediasoup worker created"}
+{"level":30,"time":1770027886679,"service":"media-sdk","workerPid":27768,"msg":"mediasoup worker created"}
+{"level":30,"time":1770027886788,"service":"media-sdk","workerPid":7144,"msg":"mediasoup worker created"}
+{"level":30,"time":1770027886932,"service":"media-sdk","workerPid":25624,"msg":"mediasoup worker created"}
+{"level":30,"time":1770027887044,"service":"media-sdk","workerPid":11208,"msg":"mediasoup worker created"}
+{"level":30,"time":1770027887177,"service":"media-sdk","workerPid":20848,"msg":"mediasoup worker created"}
+{"level":30,"time":1770027887316,"service":"media-sdk","workerPid":4672,"msg":"mediasoup worker created"}
+{"level":30,"time":1770027887437,"service":"media-sdk","workerPid":17700,"msg":"mediasoup worker created"}
+{"level":30,"time":1770027887556,"service":"media-sdk","workerPid":21296,"msg":"mediasoup worker created"}
+{"level":30,"time":1770027887675,"service":"media-sdk","workerPid":22968,"msg":"mediasoup worker created"}
+{"level":30,"time":1770027887675,"service":"media-sdk","workers":12,"msg":"mediasoup workers started"}
+{"level":30,"time":1770027887676,"service":"media-sdk","msg":"MediaSDK started"}
+{"level":30,"time":1770028338600,"service":"media-sdk","msg":"WebSocket connected"}
+{"level":30,"time":1770028338607,"service":"media-sdk","workerPid":7784,"msg":"creating router"}
+{"level":40,"time":1770028338632,"service":"media-sdk","msg":"Unknown message"}
+{"level":30,"time":1770028338638,"service":"media-sdk","routerId":"cf394283-ba31-4ea2-aa2f-4efb6f925234","workerPid":7784,"msg":"router created"}
+{"level":30,"time":1770028338653,"service":"media-sdk","msg":"active speaker observer initialized"}
+{"level":30,"time":1770028338654,"service":"media-sdk","msg":"room created"}
+{"level":50,"time":1770028338657,"service":"media-sdk","msg":"WS error"}
+{"level":30,"time":1770028438288,"service":"media-sdk","msg":"WebSocket disconnected"}
+{"level":30,"time":1770028446652,"service":"media-sdk","msg":"WebSocket connected"}
+{"level":50,"time":1770028446658,"service":"media-sdk","msg":"WS error"}
+{"level":40,"time":1770028446663,"service":"media-sdk","msg":"Unknown message"}
+{"level":30,"time":1770028460829,"service":"media-sdk","msg":"WebSocket connected"}
+{"level":50,"time":1770028460831,"service":"media-sdk","msg":"WS error"}
+{"level":40,"time":1770028460833,"service":"media-sdk","msg":"Unknown message"}
+{"level":30,"time":1770028638731,"service":"media-sdk","msg":"room idle timeout reached, cleaning up"}
+{"level":30,"time":1770028638732,"service":"media-sdk","msg":"closing room"}
+{"level":30,"time":1770028638734,"service":"media-sdk","msg":"room removed"}
+{"level":30,"time":1770028938239,"service":"media-sdk","msg":"WebSocket disconnected"}
+{"level":30,"time":1770028939794,"service":"media-sdk","msg":"WebSocket disconnected"}
+{"level":30,"time":1770028948192,"service":"media-sdk","msg":"WebSocket connected"}
+{"level":30,"time":1770028948196,"service":"media-sdk","workerPid":34648,"msg":"creating router"}
+{"level":30,"time":1770028948199,"service":"media-sdk","routerId":"0ca3185e-cbf2-417b-89f6-b23626ddea8c","workerPid":34648,"msg":"router created"}
+{"level":30,"time":1770028948200,"service":"media-sdk","msg":"active speaker observer initialized"}
+{"level":30,"time":1770028948201,"service":"media-sdk","msg":"room created"}
+{"level":50,"time":1770028948202,"service":"media-sdk","msg":"WS error"}
+{"level":30,"time":1770029179263,"service":"media-sdk","msg":"WebSocket disconnected"}
+{"level":30,"time":1770029186382,"service":"media-sdk","msg":"WebSocket connected"}
+{"level":50,"time":1770029186387,"service":"media-sdk","msg":"WS error"}
+{"level":30,"time":1770029186393,"service":"media-sdk","workerPid":15200,"msg":"creating router"}
+{"level":30,"time":1770029186401,"service":"media-sdk","routerId":"81687a62-364d-4cd9-8404-6cad27252184","workerPid":15200,"msg":"router created"}
+{"level":30,"time":1770029186406,"service":"media-sdk","roomId":"d915ca37-829f-40af-8225-4c7f42d96f8f","msg":"active speaker observer initialized"}
+{"level":30,"time":1770029186407,"service":"media-sdk","roomId":"d915ca37-829f-40af-8225-4c7f42d96f8f","msg":"room created"}
+{"level":50,"time":1770029186409,"service":"media-sdk","msg":"WS error"}
+{"level":30,"time":1770029195795,"service":"media-sdk","msg":"WebSocket connected"}
+{"level":50,"time":1770029195800,"service":"media-sdk","msg":"WS error"}
+{"level":30,"time":1770029225686,"service":"media-sdk","msg":"WebSocket disconnected"}
+{"level":30,"time":1770029248289,"service":"media-sdk","msg":"room idle timeout reached, cleaning up"}
+{"level":30,"time":1770029248290,"service":"media-sdk","msg":"closing room"}
+{"level":30,"time":1770029248291,"service":"media-sdk","msg":"room removed"}
+{"level":30,"time":1770029267072,"service":"media-sdk","msg":"WebSocket connected"}
+{"level":30,"time":1770029267075,"service":"media-sdk","workerPid":27768,"msg":"creating router"}
+{"level":30,"time":1770029267080,"service":"media-sdk","routerId":"72bb0f60-8533-454c-b6e0-6ade0fa8b207","workerPid":27768,"msg":"router created"}
+{"level":30,"time":1770029267083,"service":"media-sdk","msg":"active speaker observer initialized"}
+{"level":30,"time":1770029267084,"service":"media-sdk","msg":"room created"}
+{"level":50,"time":1770029267085,"service":"media-sdk","msg":"WS error"}
+{"level":50,"time":1770029267095,"service":"media-sdk","msg":"WS error"}
+{"level":30,"time":1770029486475,"service":"media-sdk","roomId":"d915ca37-829f-40af-8225-4c7f42d96f8f","msg":"room idle timeout reached, cleaning up"}
+{"level":30,"time":1770029486476,"service":"media-sdk","roomId":"d915ca37-829f-40af-8225-4c7f42d96f8f","msg":"closing room"}
+{"level":30,"time":1770029486477,"service":"media-sdk","roomId":"d915ca37-829f-40af-8225-4c7f42d96f8f","msg":"room removed"}
+{"level":30,"time":1770029567139,"service":"media-sdk","msg":"room idle timeout reached, cleaning up"}
+{"level":30,"time":1770029567140,"service":"media-sdk","msg":"closing room"}
+{"level":30,"time":1770029567141,"service":"media-sdk","msg":"room removed"}
+{"level":30,"time":1770030616038,"service":"media-sdk","msg":"WebSocket disconnected"}
+{"level":30,"time":1770030618083,"service":"media-sdk","msg":"WebSocket disconnected"}
+{"level":30,"time":1770030753436,"service":"media-sdk","msg":"WebSocket connected"}
+{"level":30,"time":1770030753446,"service":"media-sdk","workerPid":7144,"msg":"creating router"}
+{"level":30,"time":1770030753465,"service":"media-sdk","routerId":"4c824a43-ea89-401e-bb81-f0889cafb882","workerPid":7144,"msg":"router created"}
+{"level":30,"time":1770030753469,"service":"media-sdk","roomId":"24c01a5c-4563-4a04-bba4-0e2c66f6b123","msg":"active speaker observer initialized"}
+{"level":30,"time":1770030753470,"service":"media-sdk","roomId":"24c01a5c-4563-4a04-bba4-0e2c66f6b123","msg":"room created"}
+{"level":50,"time":1770030753473,"service":"media-sdk","msg":"WS error"}
+{"level":30,"time":1770030766884,"service":"media-sdk","msg":"WebSocket connected"}
+{"level":50,"time":1770030766893,"service":"media-sdk","msg":"WS error"}
+{"level":30,"time":1770031053555,"service":"media-sdk","roomId":"24c01a5c-4563-4a04-bba4-0e2c66f6b123","msg":"room idle timeout reached, cleaning up"}
+{"level":30,"time":1770031053556,"service":"media-sdk","roomId":"24c01a5c-4563-4a04-bba4-0e2c66f6b123","msg":"closing room"}
+{"level":30,"time":1770031053557,"service":"media-sdk","roomId":"24c01a5c-4563-4a04-bba4-0e2c66f6b123","msg":"room removed"}
+{"level":30,"time":1770031952711,"service":"media-sdk","msg":"WebSocket disconnected"}
+{"level":30,"time":1770031954825,"service":"media-sdk","msg":"WebSocket disconnected"}
+{"level":30,"time":1770098314775,"service":"media-sdk","msg":"WebSocket connected"}
+{"level":30,"time":1770098314808,"service":"media-sdk","workerPid":25624,"msg":"creating router"}
+{"level":30,"time":1770098314873,"service":"media-sdk","routerId":"54cef8dd-8443-4010-9f9f-7f71a798b415","workerPid":25624,"msg":"router created"}
+{"level":30,"time":1770098314885,"service":"media-sdk","roomId":"4a9cc944-0468-488a-8b4b-9d297722c3ed","msg":"active speaker observer initialized"}
+{"level":30,"time":1770098314887,"service":"media-sdk","roomId":"4a9cc944-0468-488a-8b4b-9d297722c3ed","msg":"room created"}
+{"level":50,"time":1770098314917,"service":"media-sdk","msg":"WS error"}

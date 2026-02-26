@@ -1,0 +1,153 @@
+{"level":30,"time":"2026-02-10 21:58:37","service":"media-sdk","workerPid":21540,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-10 21:58:37","service":"media-sdk","workerPid":30424,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-10 21:58:37","service":"media-sdk","workerPid":32848,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-10 21:58:37","service":"media-sdk","workerPid":10044,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-10 21:58:37","service":"media-sdk","workerPid":27216,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-10 21:58:37","service":"media-sdk","workerPid":18292,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-10 21:58:38","service":"media-sdk","workerPid":24012,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-10 21:58:38","service":"media-sdk","workerPid":33576,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-10 21:58:38","service":"media-sdk","workerPid":15856,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-10 21:58:38","service":"media-sdk","workerPid":12296,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-10 21:58:38","service":"media-sdk","workerPid":15432,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-10 21:58:38","service":"media-sdk","workerPid":32240,"msg":"mediasoup worker created"}
+{"level":30,"time":"2026-02-10 21:58:38","service":"media-sdk","workers":12,"msg":"mediasoup workers started"}
+{"level":30,"time":"2026-02-10 22:03:18","service":"media-sdk","workerPid":21540,"msg":"creating router"}
+{"level":30,"time":"2026-02-10 22:03:18","service":"media-sdk","routerId":"4f127e9d-606a-4647-b248-9f61cf4cacf2","codecs":[{"kind":"audio","mimeType":"audio/opus"},{"kind":"video","mimeType":"video/VP8"},{"kind":"video","mimeType":"video/rtx"}],"msg":"router RTP codecs"}
+{"level":30,"time":"2026-02-10 22:03:18","service":"media-sdk","routerId":"4f127e9d-606a-4647-b248-9f61cf4cacf2","workerPid":21540,"msg":"router created"}
+{"level":30,"time":"2026-02-10 22:03:18","service":"media-sdk","roomId":"b93c9da0-f88c-488a-a529-5c88ad9b8a0b","msg":"active speaker observer initialized"}
+{"level":30,"time":"2026-02-10 22:03:18","service":"media-sdk","roomId":"b93c9da0-f88c-488a-a529-5c88ad9b8a0b","msg":"room created"}
+{"level":30,"time":"2026-02-10 22:03:18","service":"media-sdk","roomId":"b93c9da0-f88c-488a-a529-5c88ad9b8a0b","iceServersCount":1,"msg":"ICE servers set on room"}
+{"level":30,"time":"2026-02-10 22:03:18","service":"media-sdk","roomId":"b93c9da0-f88c-488a-a529-5c88ad9b8a0b","peerId":"dev-f15981b6-3a38-42ff-bd5d-ddbebbc933bc","msg":"peer added to room"}
+{"level":30,"time":"2026-02-10 22:03:22","service":"media-sdk","peerId":"dev-f15981b6-3a38-42ff-bd5d-ddbebbc933bc","transportId":"919b5198-399c-4ee4-937f-021775f16db0","msg":"transport connected"}
+{"level":30,"time":"2026-02-10 22:03:23","service":"media-sdk","peerId":"dev-f15981b6-3a38-42ff-bd5d-ddbebbc933bc","producerId":"eb9c4e8f-7e07-4b06-8059-47e15509de82","kind":"audio","msg":"producer created"}
+{"level":30,"time":"2026-02-10 22:03:24","service":"media-sdk","peerId":"dev-f15981b6-3a38-42ff-bd5d-ddbebbc933bc","producerId":"30fc9e3a-e7af-481f-9ba4-985aca1adff5","kind":"video","msg":"producer created"}
+{"level":30,"time":"2026-02-10 22:03:46","service":"media-sdk","roomId":"b93c9da0-f88c-488a-a529-5c88ad9b8a0b","iceServersCount":1,"msg":"ICE servers set on room"}
+{"level":30,"time":"2026-02-10 22:03:46","service":"media-sdk","roomId":"b93c9da0-f88c-488a-a529-5c88ad9b8a0b","peerId":"dev-d9ec0ce6-7e2a-4c14-95d4-46ba145707eb","msg":"peer added to room"}
+{"level":30,"time":"2026-02-10 22:03:49","service":"media-sdk","peerId":"dev-d9ec0ce6-7e2a-4c14-95d4-46ba145707eb","consumerId":"8af2213e-45ee-4154-be26-2b20ed1335a4","producerId":"eb9c4e8f-7e07-4b06-8059-47e15509de82","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:03:50","service":"media-sdk","peerId":"dev-d9ec0ce6-7e2a-4c14-95d4-46ba145707eb","consumerId":"8acbab4c-03f7-4234-a246-76f41e0696d2","producerId":"30fc9e3a-e7af-481f-9ba4-985aca1adff5","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:03:51","service":"media-sdk","peerId":"dev-d9ec0ce6-7e2a-4c14-95d4-46ba145707eb","transportId":"48f0f752-bc79-4559-8152-333d5ee08aec","msg":"transport connected"}
+{"level":30,"time":"2026-02-10 22:03:51","service":"media-sdk","peerId":"dev-d9ec0ce6-7e2a-4c14-95d4-46ba145707eb","transportId":"6cf50f0a-fc76-4a7e-b2e0-bc436b6f90f2","msg":"transport connected"}
+{"level":30,"time":"2026-02-10 22:03:52","service":"media-sdk","peerId":"dev-d9ec0ce6-7e2a-4c14-95d4-46ba145707eb","producerId":"330eacdd-a438-4e31-a9e5-1b83fab77d83","kind":"audio","msg":"producer created"}
+{"level":30,"time":"2026-02-10 22:03:52","service":"media-sdk","peerId":"dev-f15981b6-3a38-42ff-bd5d-ddbebbc933bc","consumerId":"460feefa-edae-420f-a74a-0043b94ed1d6","producerId":"330eacdd-a438-4e31-a9e5-1b83fab77d83","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:03:53","service":"media-sdk","peerId":"dev-d9ec0ce6-7e2a-4c14-95d4-46ba145707eb","producerId":"3cca7f58-a72b-4c1d-b293-817acaf48be1","kind":"video","msg":"producer created"}
+{"level":30,"time":"2026-02-10 22:03:53","service":"media-sdk","peerId":"dev-f15981b6-3a38-42ff-bd5d-ddbebbc933bc","consumerId":"b61b1f97-6bbd-4ea5-833c-e09b0a8a7a6f","producerId":"330eacdd-a438-4e31-a9e5-1b83fab77d83","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:03:53","service":"media-sdk","peerId":"dev-f15981b6-3a38-42ff-bd5d-ddbebbc933bc","consumerId":"6b746a3f-809c-4dbf-9564-1b5fd68257df","producerId":"3cca7f58-a72b-4c1d-b293-817acaf48be1","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:03:54","service":"media-sdk","peerId":"dev-f15981b6-3a38-42ff-bd5d-ddbebbc933bc","consumerId":"f026043f-ea99-4a49-85e8-6cf05d6d1956","producerId":"3cca7f58-a72b-4c1d-b293-817acaf48be1","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:03:55","service":"media-sdk","peerId":"dev-f15981b6-3a38-42ff-bd5d-ddbebbc933bc","transportId":"23dd950d-3595-4d63-a74b-8192ac85e678","msg":"transport connected"}
+{"level":30,"time":"2026-02-10 22:08:04","service":"media-sdk","peerId":"dev-f15981b6-3a38-42ff-bd5d-ddbebbc933bc","msg":"closing peer"}
+{"level":30,"time":"2026-02-10 22:08:04","service":"media-sdk","roomId":"b93c9da0-f88c-488a-a529-5c88ad9b8a0b","peerId":"dev-f15981b6-3a38-42ff-bd5d-ddbebbc933bc","msg":"peer removed from room"}
+{"level":30,"time":"2026-02-10 22:08:06","service":"media-sdk","peerId":"dev-d9ec0ce6-7e2a-4c14-95d4-46ba145707eb","msg":"closing peer"}
+{"level":30,"time":"2026-02-10 22:08:06","service":"media-sdk","roomId":"b93c9da0-f88c-488a-a529-5c88ad9b8a0b","peerId":"dev-d9ec0ce6-7e2a-4c14-95d4-46ba145707eb","msg":"peer removed from room"}
+{"level":30,"time":"2026-02-10 22:08:09","service":"media-sdk","workerPid":30424,"msg":"creating router"}
+{"level":30,"time":"2026-02-10 22:08:09","service":"media-sdk","routerId":"d4672b44-e13f-476e-bbae-2c801692e92c","codecs":[{"kind":"audio","mimeType":"audio/opus"},{"kind":"video","mimeType":"video/VP8"},{"kind":"video","mimeType":"video/rtx"}],"msg":"router RTP codecs"}
+{"level":30,"time":"2026-02-10 22:08:09","service":"media-sdk","routerId":"d4672b44-e13f-476e-bbae-2c801692e92c","workerPid":30424,"msg":"router created"}
+{"level":30,"time":"2026-02-10 22:08:09","service":"media-sdk","roomId":"542a4a01-15bd-4685-8612-58ba7fe16a00","msg":"active speaker observer initialized"}
+{"level":30,"time":"2026-02-10 22:08:09","service":"media-sdk","roomId":"542a4a01-15bd-4685-8612-58ba7fe16a00","msg":"room created"}
+{"level":30,"time":"2026-02-10 22:08:09","service":"media-sdk","roomId":"542a4a01-15bd-4685-8612-58ba7fe16a00","iceServersCount":1,"msg":"ICE servers set on room"}
+{"level":30,"time":"2026-02-10 22:08:09","service":"media-sdk","roomId":"542a4a01-15bd-4685-8612-58ba7fe16a00","peerId":"dev-61f7c420-825a-4fa7-bbec-fb0ae8195d04","msg":"peer added to room"}
+{"level":30,"time":"2026-02-10 22:08:14","service":"media-sdk","peerId":"dev-61f7c420-825a-4fa7-bbec-fb0ae8195d04","transportId":"257bee91-9bdd-457d-9ca3-3ea163fb4652","msg":"transport connected"}
+{"level":30,"time":"2026-02-10 22:08:15","service":"media-sdk","peerId":"dev-61f7c420-825a-4fa7-bbec-fb0ae8195d04","producerId":"5d8dc42c-2278-4562-9886-8a45e423a956","kind":"audio","msg":"producer created"}
+{"level":30,"time":"2026-02-10 22:08:16","service":"media-sdk","peerId":"dev-61f7c420-825a-4fa7-bbec-fb0ae8195d04","producerId":"449b4ac7-2e0e-460c-9a2e-c95c76c16d2a","kind":"video","msg":"producer created"}
+{"level":30,"time":"2026-02-10 22:08:18","service":"media-sdk","roomId":"542a4a01-15bd-4685-8612-58ba7fe16a00","iceServersCount":1,"msg":"ICE servers set on room"}
+{"level":30,"time":"2026-02-10 22:08:18","service":"media-sdk","roomId":"542a4a01-15bd-4685-8612-58ba7fe16a00","peerId":"dev-f6e311ab-ccce-4b6e-b1cc-a3366aff302a","msg":"peer added to room"}
+{"level":30,"time":"2026-02-10 22:08:23","service":"media-sdk","peerId":"dev-f6e311ab-ccce-4b6e-b1cc-a3366aff302a","transportId":"99e55434-1c10-4e7f-a71a-74a9ce9c5df4","msg":"transport connected"}
+{"level":30,"time":"2026-02-10 22:08:24","service":"media-sdk","peerId":"dev-f6e311ab-ccce-4b6e-b1cc-a3366aff302a","consumerId":"8a086dfc-5509-4e06-85d8-2b9caa991162","producerId":"5d8dc42c-2278-4562-9886-8a45e423a956","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:08:25","service":"media-sdk","peerId":"dev-f6e311ab-ccce-4b6e-b1cc-a3366aff302a","consumerId":"93eac514-89c9-446f-9b06-5a86cc705547","producerId":"449b4ac7-2e0e-460c-9a2e-c95c76c16d2a","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:08:26","service":"media-sdk","peerId":"dev-f6e311ab-ccce-4b6e-b1cc-a3366aff302a","producerId":"773a1b8f-05fe-4cdc-85cc-f7d08201e4a0","kind":"audio","msg":"producer created"}
+{"level":30,"time":"2026-02-10 22:08:26","service":"media-sdk","peerId":"dev-61f7c420-825a-4fa7-bbec-fb0ae8195d04","consumerId":"78c10c82-ce8d-4a57-b45a-d920babf293a","producerId":"773a1b8f-05fe-4cdc-85cc-f7d08201e4a0","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:08:28","service":"media-sdk","peerId":"dev-f6e311ab-ccce-4b6e-b1cc-a3366aff302a","transportId":"12609016-44be-42a7-aa90-a76b82e03620","msg":"transport connected"}
+{"level":30,"time":"2026-02-10 22:08:28","service":"media-sdk","peerId":"dev-61f7c420-825a-4fa7-bbec-fb0ae8195d04","consumerId":"dc54e2c7-da92-43d0-a195-3798ceaa7b7f","producerId":"773a1b8f-05fe-4cdc-85cc-f7d08201e4a0","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:08:28","service":"media-sdk","peerId":"dev-f6e311ab-ccce-4b6e-b1cc-a3366aff302a","producerId":"73793f2e-a235-4d64-8ec8-68c60d8cf896","kind":"video","msg":"producer created"}
+{"level":30,"time":"2026-02-10 22:08:28","service":"media-sdk","peerId":"dev-61f7c420-825a-4fa7-bbec-fb0ae8195d04","consumerId":"1dbe1b99-5d72-4ffd-87b7-cbfeb4e225e4","producerId":"73793f2e-a235-4d64-8ec8-68c60d8cf896","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:08:29","service":"media-sdk","peerId":"dev-61f7c420-825a-4fa7-bbec-fb0ae8195d04","transportId":"d795f360-bd3a-430e-ae89-022cf4ec8954","msg":"transport connected"}
+{"level":30,"time":"2026-02-10 22:08:30","service":"media-sdk","peerId":"dev-61f7c420-825a-4fa7-bbec-fb0ae8195d04","consumerId":"e3fde3e6-1238-4015-9008-0a694d273ac7","producerId":"73793f2e-a235-4d64-8ec8-68c60d8cf896","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:12:31","service":"media-sdk","peerId":"dev-f6e311ab-ccce-4b6e-b1cc-a3366aff302a","msg":"closing peer"}
+{"level":30,"time":"2026-02-10 22:12:31","service":"media-sdk","roomId":"542a4a01-15bd-4685-8612-58ba7fe16a00","peerId":"dev-f6e311ab-ccce-4b6e-b1cc-a3366aff302a","msg":"peer removed from room"}
+{"level":30,"time":"2026-02-10 22:12:39","service":"media-sdk","peerId":"dev-61f7c420-825a-4fa7-bbec-fb0ae8195d04","msg":"closing peer"}
+{"level":30,"time":"2026-02-10 22:12:39","service":"media-sdk","roomId":"542a4a01-15bd-4685-8612-58ba7fe16a00","peerId":"dev-61f7c420-825a-4fa7-bbec-fb0ae8195d04","msg":"peer removed from room"}
+{"level":30,"time":"2026-02-10 22:13:07","service":"media-sdk","workerPid":32848,"msg":"creating router"}
+{"level":30,"time":"2026-02-10 22:13:07","service":"media-sdk","routerId":"1197d0e2-5407-47f3-83ac-25c033f4e714","codecs":[{"kind":"audio","mimeType":"audio/opus"},{"kind":"video","mimeType":"video/VP8"},{"kind":"video","mimeType":"video/rtx"}],"msg":"router RTP codecs"}
+{"level":30,"time":"2026-02-10 22:13:07","service":"media-sdk","routerId":"1197d0e2-5407-47f3-83ac-25c033f4e714","workerPid":32848,"msg":"router created"}
+{"level":30,"time":"2026-02-10 22:13:07","service":"media-sdk","roomId":"1b3ef71d-4363-4c06-bae4-783bbd40901a","msg":"active speaker observer initialized"}
+{"level":30,"time":"2026-02-10 22:13:07","service":"media-sdk","roomId":"1b3ef71d-4363-4c06-bae4-783bbd40901a","msg":"room created"}
+{"level":30,"time":"2026-02-10 22:13:07","service":"media-sdk","roomId":"1b3ef71d-4363-4c06-bae4-783bbd40901a","iceServersCount":1,"msg":"ICE servers set on room"}
+{"level":30,"time":"2026-02-10 22:13:07","service":"media-sdk","roomId":"1b3ef71d-4363-4c06-bae4-783bbd40901a","peerId":"dev-4ff1c8d6-3fa2-4b83-bd1b-5354915d8030","msg":"peer added to room"}
+{"level":30,"time":"2026-02-10 22:13:10","service":"media-sdk","peerId":"dev-4ff1c8d6-3fa2-4b83-bd1b-5354915d8030","transportId":"e36a4b31-fcdf-42c6-b4cc-ca212c050133","msg":"transport connected"}
+{"level":30,"time":"2026-02-10 22:13:11","service":"media-sdk","peerId":"dev-4ff1c8d6-3fa2-4b83-bd1b-5354915d8030","producerId":"5942d846-0eb7-43da-bc69-97877fecf6e3","kind":"audio","msg":"producer created"}
+{"level":30,"time":"2026-02-10 22:13:12","service":"media-sdk","peerId":"dev-4ff1c8d6-3fa2-4b83-bd1b-5354915d8030","producerId":"25179921-0b46-48f4-9046-4c65c9d00c96","kind":"video","msg":"producer created"}
+{"level":30,"time":"2026-02-10 22:13:18","service":"media-sdk","roomId":"b93c9da0-f88c-488a-a529-5c88ad9b8a0b","msg":"room idle timeout reached, cleaning up"}
+{"level":30,"time":"2026-02-10 22:13:18","service":"media-sdk","roomId":"b93c9da0-f88c-488a-a529-5c88ad9b8a0b","msg":"closing room"}
+{"level":30,"time":"2026-02-10 22:13:18","service":"media-sdk","roomId":"b93c9da0-f88c-488a-a529-5c88ad9b8a0b","msg":"room removed"}
+{"level":30,"time":"2026-02-10 22:13:34","service":"media-sdk","roomId":"1b3ef71d-4363-4c06-bae4-783bbd40901a","iceServersCount":1,"msg":"ICE servers set on room"}
+{"level":30,"time":"2026-02-10 22:13:34","service":"media-sdk","roomId":"1b3ef71d-4363-4c06-bae4-783bbd40901a","peerId":"dev-8d202b98-26b3-4cc6-9607-8569eefdf5d0","msg":"peer added to room"}
+{"level":30,"time":"2026-02-10 22:13:37","service":"media-sdk","peerId":"dev-8d202b98-26b3-4cc6-9607-8569eefdf5d0","transportId":"baccb17f-5edb-4d3a-bf7c-7a684cd672da","msg":"transport connected"}
+{"level":30,"time":"2026-02-10 22:13:37","service":"media-sdk","peerId":"dev-8d202b98-26b3-4cc6-9607-8569eefdf5d0","consumerId":"ae752e5a-e5c2-4036-a5bc-44952e0f2ff2","producerId":"5942d846-0eb7-43da-bc69-97877fecf6e3","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:13:38","service":"media-sdk","peerId":"dev-8d202b98-26b3-4cc6-9607-8569eefdf5d0","consumerId":"874ad4a7-eb05-4372-93b4-b6e6e879d6aa","producerId":"25179921-0b46-48f4-9046-4c65c9d00c96","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:13:39","service":"media-sdk","peerId":"dev-8d202b98-26b3-4cc6-9607-8569eefdf5d0","producerId":"c0f565e4-f4d3-4bd2-ab5d-179657c4bae8","kind":"audio","msg":"producer created"}
+{"level":30,"time":"2026-02-10 22:13:39","service":"media-sdk","peerId":"dev-4ff1c8d6-3fa2-4b83-bd1b-5354915d8030","consumerId":"021e7e66-880e-46aa-aad5-5d08671f8a14","producerId":"c0f565e4-f4d3-4bd2-ab5d-179657c4bae8","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:13:40","service":"media-sdk","peerId":"dev-8d202b98-26b3-4cc6-9607-8569eefdf5d0","transportId":"89dfaa65-983a-426a-8782-d1a5b0704208","msg":"transport connected"}
+{"level":30,"time":"2026-02-10 22:13:40","service":"media-sdk","peerId":"dev-4ff1c8d6-3fa2-4b83-bd1b-5354915d8030","consumerId":"1caab2ef-a5a3-4779-97b3-08ffdcecd64d","producerId":"c0f565e4-f4d3-4bd2-ab5d-179657c4bae8","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:13:40","service":"media-sdk","peerId":"dev-8d202b98-26b3-4cc6-9607-8569eefdf5d0","producerId":"39872b08-0325-46f2-aaa9-cd09f0291bda","kind":"video","msg":"producer created"}
+{"level":30,"time":"2026-02-10 22:13:40","service":"media-sdk","peerId":"dev-4ff1c8d6-3fa2-4b83-bd1b-5354915d8030","consumerId":"7b3efc30-b9fb-4496-b3df-84b67a666f4c","producerId":"39872b08-0325-46f2-aaa9-cd09f0291bda","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:13:41","service":"media-sdk","peerId":"dev-4ff1c8d6-3fa2-4b83-bd1b-5354915d8030","transportId":"f9fc817f-a2f3-4dcd-8004-359cefb4e177","msg":"transport connected"}
+{"level":30,"time":"2026-02-10 22:13:41","service":"media-sdk","peerId":"dev-4ff1c8d6-3fa2-4b83-bd1b-5354915d8030","consumerId":"38c63489-43fd-416c-9e09-a73aee408170","producerId":"39872b08-0325-46f2-aaa9-cd09f0291bda","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:14:18","service":"media-sdk","peerId":"dev-8d202b98-26b3-4cc6-9607-8569eefdf5d0","msg":"closing peer"}
+{"level":30,"time":"2026-02-10 22:14:18","service":"media-sdk","roomId":"1b3ef71d-4363-4c06-bae4-783bbd40901a","peerId":"dev-8d202b98-26b3-4cc6-9607-8569eefdf5d0","msg":"peer removed from room"}
+{"level":30,"time":"2026-02-10 22:14:20","service":"media-sdk","peerId":"dev-4ff1c8d6-3fa2-4b83-bd1b-5354915d8030","msg":"closing peer"}
+{"level":30,"time":"2026-02-10 22:14:20","service":"media-sdk","roomId":"1b3ef71d-4363-4c06-bae4-783bbd40901a","peerId":"dev-4ff1c8d6-3fa2-4b83-bd1b-5354915d8030","msg":"peer removed from room"}
+{"level":30,"time":"2026-02-10 22:18:09","service":"media-sdk","roomId":"542a4a01-15bd-4685-8612-58ba7fe16a00","msg":"room idle timeout reached, cleaning up"}
+{"level":30,"time":"2026-02-10 22:18:09","service":"media-sdk","roomId":"542a4a01-15bd-4685-8612-58ba7fe16a00","msg":"closing room"}
+{"level":30,"time":"2026-02-10 22:18:09","service":"media-sdk","roomId":"542a4a01-15bd-4685-8612-58ba7fe16a00","msg":"room removed"}
+{"level":30,"time":"2026-02-10 22:19:37","service":"media-sdk","roomId":"1b3ef71d-4363-4c06-bae4-783bbd40901a","msg":"room idle timeout reached, cleaning up"}
+{"level":30,"time":"2026-02-10 22:19:37","service":"media-sdk","roomId":"1b3ef71d-4363-4c06-bae4-783bbd40901a","msg":"closing room"}
+{"level":30,"time":"2026-02-10 22:19:37","service":"media-sdk","roomId":"1b3ef71d-4363-4c06-bae4-783bbd40901a","msg":"room removed"}
+{"level":30,"time":"2026-02-10 22:19:43","service":"media-sdk","workerPid":10044,"msg":"creating router"}
+{"level":30,"time":"2026-02-10 22:19:43","service":"media-sdk","routerId":"8f2c25c4-0b2a-4170-8233-e240964f6a08","codecs":[{"kind":"audio","mimeType":"audio/opus"},{"kind":"video","mimeType":"video/VP8"},{"kind":"video","mimeType":"video/rtx"}],"msg":"router RTP codecs"}
+{"level":30,"time":"2026-02-10 22:19:43","service":"media-sdk","routerId":"8f2c25c4-0b2a-4170-8233-e240964f6a08","workerPid":10044,"msg":"router created"}
+{"level":30,"time":"2026-02-10 22:19:43","service":"media-sdk","roomId":"e3f22859-4c33-4c49-809a-9507154f0df8","msg":"active speaker observer initialized"}
+{"level":30,"time":"2026-02-10 22:19:43","service":"media-sdk","roomId":"e3f22859-4c33-4c49-809a-9507154f0df8","msg":"room created"}
+{"level":30,"time":"2026-02-10 22:19:43","service":"media-sdk","roomId":"e3f22859-4c33-4c49-809a-9507154f0df8","iceServersCount":1,"msg":"ICE servers set on room"}
+{"level":30,"time":"2026-02-10 22:19:43","service":"media-sdk","roomId":"e3f22859-4c33-4c49-809a-9507154f0df8","peerId":"dev-6a934742-a2b7-4d12-8239-788bf4b5fb75","msg":"peer added to room"}
+{"level":30,"time":"2026-02-10 22:19:46","service":"media-sdk","peerId":"dev-6a934742-a2b7-4d12-8239-788bf4b5fb75","transportId":"21cbdb14-e69e-4b8f-9936-602b89bcf8f3","msg":"transport connected"}
+{"level":30,"time":"2026-02-10 22:19:47","service":"media-sdk","peerId":"dev-6a934742-a2b7-4d12-8239-788bf4b5fb75","producerId":"f9c2e1da-dd2d-4f33-869a-68e4b9964556","kind":"audio","msg":"producer created"}
+{"level":30,"time":"2026-02-10 22:19:47","service":"media-sdk","peerId":"dev-6a934742-a2b7-4d12-8239-788bf4b5fb75","producerId":"41738612-4245-466b-80c0-13fee1faceec","kind":"video","msg":"producer created"}
+{"level":30,"time":"2026-02-10 22:19:51","service":"media-sdk","roomId":"e3f22859-4c33-4c49-809a-9507154f0df8","iceServersCount":1,"msg":"ICE servers set on room"}
+{"level":30,"time":"2026-02-10 22:19:51","service":"media-sdk","roomId":"e3f22859-4c33-4c49-809a-9507154f0df8","peerId":"dev-038d8270-d5de-4e96-8adf-b5b9478135b5","msg":"peer added to room"}
+{"level":30,"time":"2026-02-10 22:19:54","service":"media-sdk","peerId":"dev-038d8270-d5de-4e96-8adf-b5b9478135b5","transportId":"6908d0c2-215d-492b-9ca0-541175b35202","msg":"transport connected"}
+{"level":30,"time":"2026-02-10 22:19:55","service":"media-sdk","peerId":"dev-038d8270-d5de-4e96-8adf-b5b9478135b5","consumerId":"ff3c0582-730c-4d8b-af21-bf8eacd3b347","producerId":"f9c2e1da-dd2d-4f33-869a-68e4b9964556","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:19:56","service":"media-sdk","peerId":"dev-038d8270-d5de-4e96-8adf-b5b9478135b5","consumerId":"22a7f837-63e3-4683-a9b9-338bb72955d5","producerId":"41738612-4245-466b-80c0-13fee1faceec","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:19:56","service":"media-sdk","peerId":"dev-038d8270-d5de-4e96-8adf-b5b9478135b5","producerId":"f4753f98-511b-4b91-9ea9-cd5437bc9f32","kind":"audio","msg":"producer created"}
+{"level":30,"time":"2026-02-10 22:19:56","service":"media-sdk","peerId":"dev-6a934742-a2b7-4d12-8239-788bf4b5fb75","consumerId":"a6be3e03-a8d8-4b4c-a4fc-ecd1bbc1b344","producerId":"f4753f98-511b-4b91-9ea9-cd5437bc9f32","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:19:59","service":"media-sdk","peerId":"dev-038d8270-d5de-4e96-8adf-b5b9478135b5","transportId":"d5ecf2fb-bd31-42bd-b2ab-6934867846db","msg":"transport connected"}
+{"level":30,"time":"2026-02-10 22:19:59","service":"media-sdk","peerId":"dev-6a934742-a2b7-4d12-8239-788bf4b5fb75","consumerId":"adfb1127-9caf-4de5-a9fe-4741a8c2c19a","producerId":"f4753f98-511b-4b91-9ea9-cd5437bc9f32","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:19:59","service":"media-sdk","peerId":"dev-038d8270-d5de-4e96-8adf-b5b9478135b5","producerId":"b11c0b27-5758-41a3-9bed-4721cf505a93","kind":"video","msg":"producer created"}
+{"level":30,"time":"2026-02-10 22:19:59","service":"media-sdk","peerId":"dev-6a934742-a2b7-4d12-8239-788bf4b5fb75","consumerId":"c81b6a15-8e08-4358-8b73-bbc0aab615da","producerId":"b11c0b27-5758-41a3-9bed-4721cf505a93","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:20:00","service":"media-sdk","peerId":"dev-6a934742-a2b7-4d12-8239-788bf4b5fb75","transportId":"061e09f1-6bfc-4167-81f3-b935f3026e16","msg":"transport connected"}
+{"level":30,"time":"2026-02-10 22:20:00","service":"media-sdk","peerId":"dev-6a934742-a2b7-4d12-8239-788bf4b5fb75","consumerId":"45fa6b52-b58f-46d5-87ed-80013129bf0f","producerId":"b11c0b27-5758-41a3-9bed-4721cf505a93","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:21:09","service":"media-sdk","peerId":"dev-6a934742-a2b7-4d12-8239-788bf4b5fb75","msg":"closing peer"}
+{"level":30,"time":"2026-02-10 22:21:09","service":"media-sdk","roomId":"e3f22859-4c33-4c49-809a-9507154f0df8","peerId":"dev-6a934742-a2b7-4d12-8239-788bf4b5fb75","msg":"peer removed from room"}
+{"level":30,"time":"2026-02-10 22:22:15","service":"media-sdk","peerId":"dev-038d8270-d5de-4e96-8adf-b5b9478135b5","msg":"closing peer"}
+{"level":30,"time":"2026-02-10 22:22:15","service":"media-sdk","roomId":"e3f22859-4c33-4c49-809a-9507154f0df8","peerId":"dev-038d8270-d5de-4e96-8adf-b5b9478135b5","msg":"peer removed from room"}
+{"level":30,"time":"2026-02-10 22:22:18","service":"media-sdk","workerPid":27216,"msg":"creating router"}
+{"level":30,"time":"2026-02-10 22:22:18","service":"media-sdk","routerId":"dd4e63e7-d7a8-4278-b3f5-edb7080e09e1","codecs":[{"kind":"audio","mimeType":"audio/opus"},{"kind":"video","mimeType":"video/VP8"},{"kind":"video","mimeType":"video/rtx"}],"msg":"router RTP codecs"}
+{"level":30,"time":"2026-02-10 22:22:18","service":"media-sdk","routerId":"dd4e63e7-d7a8-4278-b3f5-edb7080e09e1","workerPid":27216,"msg":"router created"}
+{"level":30,"time":"2026-02-10 22:22:18","service":"media-sdk","roomId":"352c085a-91f8-4ab6-96ab-440d2afdb7d9","msg":"active speaker observer initialized"}
+{"level":30,"time":"2026-02-10 22:22:18","service":"media-sdk","roomId":"352c085a-91f8-4ab6-96ab-440d2afdb7d9","msg":"room created"}
+{"level":30,"time":"2026-02-10 22:22:18","service":"media-sdk","roomId":"352c085a-91f8-4ab6-96ab-440d2afdb7d9","iceServersCount":1,"msg":"ICE servers set on room"}
+{"level":30,"time":"2026-02-10 22:22:18","service":"media-sdk","roomId":"352c085a-91f8-4ab6-96ab-440d2afdb7d9","peerId":"dev-58e964de-788f-4d95-a5d0-ed0b0088595e","msg":"peer added to room"}
+{"level":30,"time":"2026-02-10 22:22:21","service":"media-sdk","peerId":"dev-58e964de-788f-4d95-a5d0-ed0b0088595e","transportId":"a44e990e-87ac-4a1d-ba61-f42620528b51","msg":"transport connected"}
+{"level":30,"time":"2026-02-10 22:22:22","service":"media-sdk","peerId":"dev-58e964de-788f-4d95-a5d0-ed0b0088595e","producerId":"9569efa0-a3f0-4420-a326-c9a7d1b2005c","kind":"audio","msg":"producer created"}
+{"level":30,"time":"2026-02-10 22:22:23","service":"media-sdk","peerId":"dev-58e964de-788f-4d95-a5d0-ed0b0088595e","producerId":"aa4de38c-c226-49e5-bb42-b9077581ee63","kind":"video","msg":"producer created"}
+{"level":30,"time":"2026-02-10 22:22:26","service":"media-sdk","roomId":"352c085a-91f8-4ab6-96ab-440d2afdb7d9","iceServersCount":1,"msg":"ICE servers set on room"}
+{"level":30,"time":"2026-02-10 22:22:26","service":"media-sdk","roomId":"352c085a-91f8-4ab6-96ab-440d2afdb7d9","peerId":"dev-69cb547c-3001-4c77-b2cf-9f8b83cddb1a","msg":"peer added to room"}
+{"level":30,"time":"2026-02-10 22:22:29","service":"media-sdk","peerId":"dev-69cb547c-3001-4c77-b2cf-9f8b83cddb1a","transportId":"6f48f0aa-6e3e-4a7c-b7c2-42bb087880e4","msg":"transport connected"}
+{"level":30,"time":"2026-02-10 22:22:30","service":"media-sdk","peerId":"dev-69cb547c-3001-4c77-b2cf-9f8b83cddb1a","consumerId":"0e7134c7-19a3-4614-a522-4013e259c63a","producerId":"9569efa0-a3f0-4420-a326-c9a7d1b2005c","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:22:31","service":"media-sdk","peerId":"dev-69cb547c-3001-4c77-b2cf-9f8b83cddb1a","consumerId":"e841aab9-f09e-41f0-9612-96be47d33f23","producerId":"aa4de38c-c226-49e5-bb42-b9077581ee63","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:22:32","service":"media-sdk","peerId":"dev-69cb547c-3001-4c77-b2cf-9f8b83cddb1a","producerId":"66681575-db45-4fdf-95d8-c95446c9c6ac","kind":"audio","msg":"producer created"}
+{"level":30,"time":"2026-02-10 22:22:32","service":"media-sdk","peerId":"dev-58e964de-788f-4d95-a5d0-ed0b0088595e","consumerId":"e9bdd473-1f5b-4e45-a995-867ca8df14f0","producerId":"66681575-db45-4fdf-95d8-c95446c9c6ac","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:22:33","service":"media-sdk","peerId":"dev-69cb547c-3001-4c77-b2cf-9f8b83cddb1a","transportId":"8ed205a7-abc1-4d60-a756-255f43975f62","msg":"transport connected"}
+{"level":30,"time":"2026-02-10 22:22:33","service":"media-sdk","peerId":"dev-58e964de-788f-4d95-a5d0-ed0b0088595e","consumerId":"8c6f73e7-e9d6-431f-b413-3ccee67b0032","producerId":"66681575-db45-4fdf-95d8-c95446c9c6ac","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:22:33","service":"media-sdk","peerId":"dev-69cb547c-3001-4c77-b2cf-9f8b83cddb1a","producerId":"7fb67c39-cfcf-401c-bd7c-09efa376ec25","kind":"video","msg":"producer created"}
+{"level":30,"time":"2026-02-10 22:22:33","service":"media-sdk","peerId":"dev-58e964de-788f-4d95-a5d0-ed0b0088595e","consumerId":"3e1fbb33-7004-4fef-8b43-14f8bb2d777e","producerId":"7fb67c39-cfcf-401c-bd7c-09efa376ec25","msg":"consumer created"}
+{"level":30,"time":"2026-02-10 22:22:34","service":"media-sdk","peerId":"dev-58e964de-788f-4d95-a5d0-ed0b0088595e","transportId":"e4e62fd5-5b38-45e8-82f5-88873ffc0ea6","msg":"transport connected"}
+{"level":30,"time":"2026-02-10 22:22:35","service":"media-sdk","peerId":"dev-58e964de-788f-4d95-a5d0-ed0b0088595e","consumerId":"d615c30c-0404-45fa-869a-4966efb427ac","producerId":"7fb67c39-cfcf-401c-bd7c-09efa376ec25","msg":"consumer created"}

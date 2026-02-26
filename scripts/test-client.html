@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Media SDK Test</title>
+</head>
+<body>
+  <button id="join">Join</button>
+  <br /><br />
+  <video id="local" autoplay muted playsinline width="240"></video>
+  <video id="remote" autoplay playsinline width="240"></video>
+
+  <script>
+    const ws = new WebSocket("ws://localhost:3001");
+    const pc = new RTCPeerConnection();
+    let sendTransportId;
+
+    ws.onmessage = async ({ data }) => {
+      const msg = JSON.parse(data);
+
+      // 1. Joined
+      if (msg.type === "joined") {
+        pc.setConfiguration({
+          iceServers: [{ urls: "stun:stun.l.google.com:19302" }]
+        });
+      }
+
+      // 2. Transport created
+      if (msg.type === "transport-created") {
+        sendTransportId = msg.params.id;
+
+        await pc.setRemoteDescription({
+          type: "offer",
+          sdp: "v=0"
+        });
+
+        ws.send(JSON.stringify({
+          type: "connect-transport",
+          transportId: sendTransportId,
+          dtlsParameters: pc.sctp?.transport?.dtlsParameters || {}
+        }));
+      }
+
+      // 3. Consume remote track
+      if (msg.type === "new-consumer") {
+        const stream = new MediaStream();
+        stream.addTrack(pc.getReceivers()[0].track);
+        document.getElementById("remote").srcObject = stream;
+      }
+    };
+
+    // Handle incoming tracks
+    pc.ontrack = e => {
+      document.getElementById("remote").srcObject = e.streams[0];
+    };
+
+    // Join flow
+    document.getElementById("join").onclick = async () => {
+      ws.send(JSON.stringify({
+        type: "join",
+        roomId: "test-room",
+        peerId: Math.random().toString(36).slice(2)
+      }));
+
+      // Create transport
+      ws.send(JSON.stringify({
+        type: "create-transport",
+        direction: "send"
+      }));
+
+      // Get camera & mic
+      const stream = await navigator.mediaDevices.getUserMedia({
+        audio: true,
+        video: true
+      });
+
+      document.getElementById("local").srcObject = stream;
+
+      // Add tracks
+      stream.getTracks().forEach(track => pc.addTrack(track, stream));
+    };
+  </script>
+</body>
+</html>
